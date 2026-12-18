@@ -86,6 +86,7 @@ All application and monitoring resources live in the `food-ordering` namespace a
 ```text
 SSED-ESE-Set-B/
 ├── README.md
+├── README_SOLUTION.md
 ├── .env.example
 ├── .gitignore
 ├── docker-compose.yml
