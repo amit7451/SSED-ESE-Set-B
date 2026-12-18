@@ -1,0 +1,17 @@
+# Compiled binaries & build outputs
+backend/target/
+frontend/dist/
+frontend/.angular/
+frontend/node_modules/
+
+# Environment & local secrets
+.env
+*.env.local
+
+# IDE & OS metadata
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+*.log

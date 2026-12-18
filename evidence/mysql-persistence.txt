@@ -1,0 +1,19 @@
+﻿docker : mysql: [Warning] Using a password on the command line interface can be insecure.
+At line:1 char:190
++ ... ESE-Set-B"; docker exec food-ordering-mysql mysql -ufood -pchange-me  ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (mysql: [Warning...an be insecure.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+id	name	price
+1	Margherita Pizza	249
+2	Veg Burger	129
+3	Pasta Alfredo	199
+id	order_code	total_amount	created_at
+1	FOOD-447DDBB1	249	2026-12-18 09:03:45
+2	FOOD-A6CB58DD	249	2026-12-18 09:04:04
+3	FOOD-66BD4EBC	249	2026-12-18 09:07:19
+id	order_id	menu_item_id	item_name	quantity	unit_price
+1	1	1	Margherita Pizza	1	249
+2	2	1	Margherita Pizza	1	249
+3	3	1	Margherita Pizza	1	249
