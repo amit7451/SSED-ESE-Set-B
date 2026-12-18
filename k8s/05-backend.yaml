@@ -24,8 +24,7 @@ spec:
             - until nc -z mysql.food-ordering.svc.cluster.local 3306; do echo "Waiting for MySQL..."; sleep 3; done
       containers:
         - name: backend
-          # Replace 'your-dockerhub-username' with your Docker Hub username (or use kubectl set image for local images)
-          image: your-dockerhub-username/food-ordering-backend:1.0.0
+          image: amit7451/food-ordering-backend:1.0.0
           imagePullPolicy: IfNotPresent
           ports:
             - name: http

@@ -17,8 +17,7 @@ spec:
     spec:
       containers:
         - name: frontend
-          # Replace 'your-dockerhub-username' with your Docker Hub username (or use kubectl set image for local images)
-          image: your-dockerhub-username/food-ordering-frontend:1.0.0
+          image: amit7451/food-ordering-frontend:1.0.0
           imagePullPolicy: IfNotPresent
           ports:
             - name: http

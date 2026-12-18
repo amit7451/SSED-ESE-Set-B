@@ -19,8 +19,8 @@
                                            "scrapeUrl":  "http://backend:8080/actuator/prometheus",
                                            "globalUrl":  "http://backend:8080/actuator/prometheus",
                                            "lastError":  "",
-                                           "lastScrape":  "2026-12-18T09:07:06.704518412Z",
-                                           "lastScrapeDuration":  0.007948971,
+                                           "lastScrape":  "2026-12-18T09:45:45.705278197Z",
+                                           "lastScrapeDuration":  0.009917205,
                                            "health":  "up",
                                            "scrapeInterval":  "15s",
                                            "scrapeTimeout":  "10s"
