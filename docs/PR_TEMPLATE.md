@@ -34,4 +34,4 @@
 - [x] Q2: Actuator Prometheus metrics, Prometheus target `UP`, and 3 PromQL queries executed
 - [x] Q2: Auto-provisioned Grafana datasource, dashboard JSON export, and 4 populated panels
 - [x] Q2: Grafana alert rule (`Food Ordering - High API Latency`) configured, verified, and transition demonstrated
-- [x] Real screenshots and command/API outputs committed under `evidence/` and `evidence/screenshots/`
+- [x] Real screenshots, command/API outputs, formatted Word report (`docs/SSED_Set_B_Documentation_Amit_Kumar_2400291530030.docx`), and solution guide (`README_SOLUTION.md`) included
