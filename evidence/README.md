@@ -10,6 +10,7 @@ All outputs and screenshots in this directory were captured from real executions
 | `Screenshot 2026-12-18 145842.png` | `docker login` (`amit7451`) and `kubectl apply` of namespace, app, and monitoring manifests |
 | `Screenshot 2026-12-18 151500.png` | Initial `kubectl get` status prior to frontend image load (reference capture) |
 | `Screenshot 2026-12-18 151514.png` | Kubernetes Services (`ClusterIP`, `NodePort 30080`), `mysql-pvc` `Bound`, and Ingress (`food-ordering.local`) |
+| `Screenshot 2026-12-18 154600_k8s_running.png` | Final Kubernetes verification (`kubectl get namespaces`, `pods`, `deployments`, `svc`, `pvc -n food-ordering` showing all 5 Pods `1/1 Running` and `mysql-pvc` `Bound`) |
 | `Screenshot 2026-12-18 151753.png` | Campus Eats Angular UI (`http://localhost:8081`) displaying menu items from MySQL |
 | `Screenshot 2026-12-18 151942.png` | Spring Boot `/actuator/prometheus` metrics endpoint output |
 | `Screenshot 2026-12-18 152009.png` | Prometheus Targets (`http://localhost:9090/targets`) showing `food-ordering-backend` **`UP`** |
